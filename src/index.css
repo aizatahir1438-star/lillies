@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-display: "Playfair Display", serif;
+
+  --color-lilies-bg: #FDFCFB;
+  --color-lilies-primary: #9D8DF1;
+  --color-lilies-secondary: #82A3A1;
+  --color-lilies-gold: #D4AF37;
+  --color-lilies-ink: #2D2D2D;
+  --color-lilies-soft-purple: #E9E4FF;
+  --color-lilies-soft-green: #E8F0EF;
+}
+
+@layer base {
+  body {
+    @apply bg-lilies-bg text-lilies-ink font-sans antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.glass-card {
+  @apply bg-white/40 backdrop-blur-md border border-white/20 shadow-sm;
+}
+
+.markdown-body {
+  @apply font-serif text-lg leading-relaxed space-y-4;
+}
+
+.markdown-body h1 { @apply text-3xl font-display mb-6; }
+.markdown-body h2 { @apply text-2xl font-display mt-8 mb-4; }
+.markdown-body h3 { @apply text-xl font-display mt-6 mb-3; }
+.markdown-body p { @apply mb-4; }
+.markdown-body ul { @apply list-disc pl-6 mb-4; }
+.markdown-body li { @apply mb-2; }
+
